@@ -1,6 +1,6 @@
 Source: [Pytorch/Vision repo](https://github.com/pytorch/vision/tree/master/torchvision)
 
-(`inceptionv3` included in [Inception*](https://github.com/CeLuigi/models-comparison.pytorch#inception))
+(`inceptionv3` included in [Inception*](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models))
 
 - `resnet18(num_classes=1000, pretrained='imagenet')`
 - `resnet34(num_classes=1000, pretrained='imagenet')`
