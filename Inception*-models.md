@@ -1,5 +1,5 @@
 ## Inception-v3
-C.Szegedy, V.Vanhoucke, S.Ioffe, J.Shlens, and Z.Wojna,“Rethinking the inception architecture for computer vision,” in Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2016, pp. 2818– 2826.
+C. Szegedy, V. Vanhoucke, S. Ioffe, J. Shlens, and Z. Wojna, “Rethinking the inception architecture for computer vision,” in Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2016, pp. 2818– 2826.
 ```
 @inproceedings{szegedy2016rethinking,
   title={Rethinking the inception architecture for computer vision},
