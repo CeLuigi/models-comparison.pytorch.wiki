@@ -44,4 +44,4 @@
 - [VGG13_BN](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models)
 - [VGG16_BN](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models)
 - [VGG19_BN](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models)
-- [Xception](https://github.com/CeLuigi/models-comparison.pytorch#xception)
+- [Xception](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Xception-model)
