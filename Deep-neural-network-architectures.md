@@ -12,7 +12,7 @@
 - [DualPathNet107](https://github.com/CeLuigi/models-comparison.pytorch#dualpathnetworks)
 - [DualPathNet131](https://github.com/CeLuigi/models-comparison.pytorch#dualpathnetworks)
 - [FBResNet152](https://github.com/CeLuigi/models-comparison.pytorch#facebook-resnet)
-- [GoogLeNet](https://github.com/CeLuigi/models-comparison.pytorch#googlenet)
+- [GoogLeNet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/GoogLeNet-model)
 - [InceptionResNetV2](https://github.com/CeLuigi/models-comparison.pytorch#inception)
 - [InceptionV3](https://github.com/CeLuigi/models-comparison.pytorch#inception)
 - [InceptionV4](https://github.com/CeLuigi/models-comparison.pytorch#inception)
