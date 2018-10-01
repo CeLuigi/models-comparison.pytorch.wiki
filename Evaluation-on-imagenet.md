@@ -1,6 +1,6 @@
 ### Accuracy on validation set (single model)
 
-Results were obtained using (center cropped) images of the same size than during the training process.
+Results were obtained using (center cropped) images of the same size.
 
 Model | Version | Acc@1 | Acc@5
 --- | --- | --- | ---
