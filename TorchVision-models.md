@@ -1,6 +1,11 @@
 Source: [Pytorch/Vision repo](https://github.com/pytorch/vision/tree/master/torchvision)
 
 (`inceptionv3` included in [Inception*](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models))
+## AlexNet
+```
+``
+- `alexnet(num_classes=1000, pretrained='imagenet')`
+
 ## ResNet*
 K. He, X. Zhang, S. Ren, and J. Sun, “Deep residual learning for image recognition,” in Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2016, pp. 770–778.
 ```
@@ -39,7 +44,17 @@ G. Huang, Z. Liu, K. Q. Weinberger, and L. van der Maaten, “Densely connected 
 ## SqueezeNet*
 - `squeezenet1_0(num_classes=1000, pretrained='imagenet')`
 - `squeezenet1_1(num_classes=1000, pretrained='imagenet')`
-- `alexnet(num_classes=1000, pretrained='imagenet')`
+
+## VGG*
+K. Simonyan and A. Zisserman, “Very deep convolutional networks for large-scale image recognition,” arXiv preprint arXiv:1409.1556, 2014.
+```
+@article{simonyan2014very,
+  title={Very deep convolutional networks for large-scale image recognition},
+  author={Simonyan, Karen and Zisserman, Andrew},
+  journal={arXiv preprint arXiv:1409.1556},
+  year={2014}
+}
+```
 - `vgg11(num_classes=1000, pretrained='imagenet')`
 - `vgg13(num_classes=1000, pretrained='imagenet')`
 - `vgg16(num_classes=1000, pretrained='imagenet')`
