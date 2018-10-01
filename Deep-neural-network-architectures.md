@@ -33,7 +33,7 @@
 - [SE-ResNet152](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models)
 - [SE-ResNeXt50_32x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models)
 - [SE-ResNeXt101_32x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models)
-- [ShuffleNet](https://github.com/CeLuigi/models-comparison.pytorch#shufflenet)
+- [ShuffleNet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/ShuffleNet-model)
 - [SqueezeNet1_0](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models)
 - [SqueezeNet1_1](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models)
 - [VGG11](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models)
