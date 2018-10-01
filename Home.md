@@ -1,2 +1,2 @@
-* [Deep neaural network architectures](https://github.com/CeLuigi/models-comparison.pytorch/wiki/DNNs-architectures)
+* [Deep neaural network architectures](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Deep-neural-network-architectures)
 * [Accuracy on ImageNet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Evaluation-on-imagenet)
