@@ -1,4 +1,4 @@
-- [AlexNet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models)
+- [AlexNet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#AlexNet)
 - [BNInception](https://github.com/CeLuigi/models-comparison.pytorch/wiki/BNInception-model)
 - [CaffeResNet101](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Other-models/#caffe-resnet)
 - [DenseNet121](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models)
