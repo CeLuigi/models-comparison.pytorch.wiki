@@ -2,9 +2,17 @@ Source: [Pytorch/Vision repo](https://github.com/pytorch/vision/tree/master/torc
 
 (`inceptionv3` included in [Inception*](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models))
 ## AlexNet
+A. Krizhevsky, I. Sutskever, and G. E. Hinton, “Imagenet classification with deep convolutional neural networks,” in Advances in Neural Information Processing Systems (NIPS), 2012, pp. 1097–1105.
 ```
-``
-- `alexnet(num_classes=1000, pretrained='imagenet')`
+@inproceedings{krizhevsky2012imagenet,
+  title={Imagenet classification with deep convolutional neural networks},
+  author={Krizhevsky, Alex and Sutskever, Ilya and Hinton, Geoffrey E},
+  booktitle={Advances in Neural Information Processing Systems (NIPS)},
+  pages={1097--1105},
+  year={2012}
+}
+```
+- alexnet(num_classes=1000, pretrained='imagenet')`
 
 ## ResNet*
 K. He, X. Zhang, S. Ren, and J. Sun, “Deep residual learning for image recognition,” in Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2016, pp. 770–778.
