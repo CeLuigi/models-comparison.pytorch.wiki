@@ -1,5 +1,5 @@
-F. Chollet, “Xception: Deep learning with depthwise separable convo- lutions,” in Conference on Computer Vision and Pattern Recognition
-(CVPR). IEEE, 2017.
+F. Chollet, “Xception: Deep learning with depthwise separable convolutions,” in Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2017.
+
 ´´´
 @InProceedings{Chollet_2017_CVPR,
 author = {Chollet, Francois},
