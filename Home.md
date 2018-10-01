@@ -1,1 +1,2 @@
+[Deep neaural network architectures](https://github.com/CeLuigi/models-comparison.pytorch/wiki/DNNs-architectures)
 [Accuracy on ImageNet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Evaluation-on-imagenet)
