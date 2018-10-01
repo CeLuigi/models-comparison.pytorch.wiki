@@ -1,6 +1,5 @@
 Source: [Pytorch/Vision repo](https://github.com/pytorch/vision/tree/master/torchvision)
 
-(`inceptionv3` included in [Inception*](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models))
 ## AlexNet
 A. Krizhevsky, I. Sutskever, and G. E. Hinton, “Imagenet classification with deep convolutional neural networks,” in Advances in Neural Information Processing Systems (NIPS), 2012, pp. 1097–1105.
 ```
