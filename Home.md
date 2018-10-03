@@ -1,5 +1,5 @@
 # Architectures
-We collect 40 state-of-the-art [Deep neural network architectures](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Deep-neural-network-architectures).
+We collect 40 state-of-the-art [Deep neural network architectures](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Deep-neural-network-architectures) already trained on ImageNet-1k.
 
 # Performance indices
 We consider multiple performance indices useful for a comprehensive benchmark of DNN models. Specifically, we measure:
