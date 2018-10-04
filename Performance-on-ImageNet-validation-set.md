@@ -58,6 +58,7 @@ Model | Version | Acc@1 | Acc@5
 [ResNet18](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#resnet) | [Pytorch](https://github.com/pytorch/vision#models) | 69.64 | 88.98
 [MobileNet-v1](https://github.com/CeLuigi/models-comparison.pytorch/wiki/MobileNet*-models#mobilenet-v1) | [PyTorch](https://github.com/marvis/pytorch-mobilenet) | 69.52 | 88.98
 [VGG11](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#vgg) | [Pytorch](https://github.com/pytorch/vision#models) | 68.87 | 88.66
+[ShuffleNet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/ShuffleNet-model) | [Pytorch](https://github.com/ericsun99/ShuffleNet-1g8-Pytorch) | 67.41 | 87.26
 [GoogLeNet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/GoogLeNet-model) | Our porting | 66.45 | 87.52
 [SqueezeNet-v1.1](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#squeezenet) | [Pytorch](https://github.com/pytorch/vision#models) | 58.18 | 80.51
 [SqueezeNet-v1.0](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#squeezenet) | [Pytorch](https://github.com/pytorch/vision#models) | 58.00 | 80.49
