@@ -58,6 +58,8 @@ NASNet-A-Mobile | [Tensorflow](https://github.com/tensorflow/models/tree/master/
 [VGG11_BN](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 70.452 | 89.818
 [ResNet18](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 70.142 | 89.274
 [VGG13](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 69.662 | 89.264
+
+[MobileNet-v1](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 68.87 | 88.66
 [VGG11](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 68.87 | 88.66
 [GoogLeNet](https://github.com/CeLuigi/models-comparison.pytorch/blob/master/pretrainedmodels/models/googlenet.py) | Our porting | 66.45 | 87.52
 [SqueezeNet1_1](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 58.18 | 80.51
