@@ -26,21 +26,20 @@ SE-ResNeXt50_32x4d | [Caffe](https://github.com/hujie-frank/SENet) | 79.03 | 94.
 [Xception](https://github.com/CeLuigi/models-comparison.pytorch#xception) | Our porting | 78.888 | 94.292
 ResNeXt101_32x4d | [Torch7](https://github.com/facebookresearch/ResNeXt) | 78.8 | 94.4
 SE-ResNet152 | [Caffe](https://github.com/hujie-frank/SENet) | 78.66 | 94.46
-[SE-ResNet152](https://github.com/CeLuigi/models-comparison.pytorch#senet) | Our porting | 78.658 | 94.374
-ResNet152 | [Pytorch](https://github.com/pytorch/vision#models) | 78.428 | 94.110
-[SE-ResNet101](https://github.com/CeLuigi/models-comparison.pytorch#senet) | Our porting | 78.396 | 94.258
-SE-ResNet101 | [Caffe](https://github.com/hujie-frank/SENet) | 78.25 | 94.28
-[ResNeXt101_32x4d](https://github.com/CeLuigi/models-comparison.pytorch#resnext) | Our porting | 78.188 | 93.886
-FBResNet152 | [Torch7](https://github.com/facebook/fb.resnet.torch) | 77.84 | 93.84
-SE-ResNet50 | [Caffe](https://github.com/hujie-frank/SENet) | 77.63 | 93.64
-[SE-ResNet50](https://github.com/CeLuigi/models-comparison.pytorch#senet) | Our porting | 77.636 | 93.752
-[DenseNet161](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 77.560 | 93.798
-[ResNet101](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 77.438 | 93.672
-[FBResNet152](https://github.com/CeLuigi/models-comparison.pytorch#facebook-resnet) | Our porting | 77.386 | 93.594
-[InceptionV3](https://github.com/CeLuigi/models-comparison.pytorch#inception) | [Pytorch](https://github.com/pytorch/vision#models) | 77.294 | 93.454
-[DenseNet201](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 77.152 | 93.548
-[DualPathNet68b_5k](https://github.com/CeLuigi/models-comparison.pytorch#dualpathnetworks) | Our porting | 77.034 | 93.590
-CaffeResnet101 | [Caffe](https://github.com/KaimingHe/deep-residual-networks) | 76.40 | 92.90
+[SE-ResNet152](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | Our porting | 78.64 | 94.39
+[SE-ResNet101](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | Our porting | 78.42 | 94.17
+[SE-ResNet101](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | [Caffe](https://github.com/hujie-frank/SENet) | 78.25 | 94.28
+[ResNet152](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#resnet) | [Pytorch](https://github.com/pytorch/vision#models) | 78.25 | 93.98
+[ResNeXt101_32x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/ResNeXt*-models) | Our porting | 78.22 | 93.94
+[FBResNet152](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Other-models#facebook-resnet) | [Torch7](https://github.com/facebook/fb.resnet.torch) | 77.84 | 93.84
+[SE-ResNet50](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | [Caffe](https://github.com/hujie-frank/SENet) | 77.63 | 93.64
+[SE-ResNet50](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | Our porting | 77.61 | 93.80
+[InceptionV3](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v3) | [Pytorch](https://github.com/pytorch/vision#models) | 77.50 | 93.59
+[FBResNet152](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Other-models#facebook-resnet) | Our porting | 77.44 | 93.54
+[ResNet101](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#resnet) | [Pytorch](https://github.com/pytorch/vision#models) | 77.31 | 93.56
+[DenseNet161](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#densenet) | [Pytorch](https://github.com/pytorch/vision#models) | 77.15 | 93.60
+[DenseNet201](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#densenet) | [Pytorch](https://github.com/pytorch/vision#models) | 76.93 | 93.39
+[CaffeResnet101](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Other-models#caffe-resnet) | [Caffe](https://github.com/KaimingHe/deep-residual-networks) | 76.40 | 92.90
 [CaffeResnet101](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Other-models#caffe-resnet) | Our porting | 76.11 | 92.70
 [ResNet50](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#resnet) | [Pytorch](https://github.com/pytorch/vision#models) | 76.01 | 92.93
 [DualPathNet68](https://github.com/CeLuigi/models-comparison.pytorch/wiki/DPN*-models) | Our porting | 75.95 | 92.78
