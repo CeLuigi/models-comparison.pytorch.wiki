@@ -40,14 +40,13 @@ SE-ResNet50 | [Caffe](https://github.com/hujie-frank/SENet) | 77.63 | 93.64
 [InceptionV3](https://github.com/CeLuigi/models-comparison.pytorch#inception) | [Pytorch](https://github.com/pytorch/vision#models) | 77.294 | 93.454
 [DenseNet201](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 77.152 | 93.548
 [DualPathNet68b_5k](https://github.com/CeLuigi/models-comparison.pytorch#dualpathnetworks) | Our porting | 77.034 | 93.590
-[CaffeResnet101](https://github.com/CeLuigi/models-comparison.pytorch#caffe-resnet) | [Caffe](https://github.com/KaimingHe/deep-residual-networks) | 76.400 | 92.900
-[CaffeResnet101](https://github.com/CeLuigi/models-comparison.pytorch#caffe-resnet) | Our porting | 76.200 | 92.766
-[DenseNet169](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 76.026 | 92.992
-[ResNet50](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 76.002 | 92.980
-[DualPathNet68](https://github.com/CeLuigi/models-comparison.pytorch#dualpathnetworks) | Our porting | 75.868 | 92.774
-[DenseNet121](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 74.646 | 92.136
-[VGG19_BN](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 74.266 | 92.066
-
+CaffeResnet101 | [Caffe](https://github.com/KaimingHe/deep-residual-networks) | 76.40 | 92.90
+[CaffeResnet101](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Other-models#caffe-resnet) | Our porting | 76.11 | 92.70
+[ResNet50](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#resnet) | [Pytorch](https://github.com/pytorch/vision#models) | 76.01 | 92.93
+[DualPathNet68](https://github.com/CeLuigi/models-comparison.pytorch/wiki/DPN*-models) | Our porting | 75.95 | 92.78
+[DenseNet169](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#densenet) | [Pytorch](https://github.com/pytorch/vision#models) | 75.63 | 92.81
+[DenseNet121](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#densenet) | [Pytorch](https://github.com/pytorch/vision#models) | 74.47 | 91.97
+[VGG19_BN](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#vgg) | [Pytorch](https://github.com/pytorch/vision#models) | 74.22 | 91.85
 NASNet-A-Mobile | [Tensorflow](https://github.com/tensorflow/models/tree/master/research/slim) | 74.00 | 91.60
 [NASNet-A-Mobile](https://github.com/CeLuigi/models-comparison.pytorch/wiki/NASNet*-models) | Our porting | 74.10 | 91.78
 [BNInception](https://github.com/CeLuigi/models-comparison.pytorch/wiki/BNInception-model) | Our porting | 73.48 | 91.55
