@@ -6,14 +6,14 @@ Model | Version | Acc@1 | Acc@5
 --- | --- | --- | ---
 [NASNet-A-Large](https://github.com/CeLuigi/models-comparison.pytorch/wiki/NASNet*-models) | [Tensorflow](https://github.com/tensorflow/models/tree/master/research/slim) | 82.69 | 96.16
 [NASNet-A-Large](https://github.com/CeLuigi/models-comparison.pytorch/wiki/NASNet*-models) | Our porting | 82.50 | 95.45
-[InceptionResNetV2](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | [Tensorflow](https://github.com/tensorflow/models/tree/master/slim) | 80.40 | 95.30
+[InceptionResNet-v2](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | [Tensorflow](https://github.com/tensorflow/models/tree/master/slim) | 80.40 | 95.30
 [SENet154](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | [Caffe](https://github.com/hujie-frank/SENet) | 81.32 | 95.53
 [SENet154](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | Our porting | 81.32 | 95.45
-[InceptionResNetV2](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | Our porting | 80.28 | 95.14
+[InceptionResNet-v2](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | Our porting | 80.28 | 95.14
 [SE-ResNeXt101_32x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | Our porting | 80.28 | 95.02
-[InceptionV4](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | [Tensorflow](https://github.com/tensorflow/models/tree/master/slim) | 80.20 | 95.30
+[Inception-v4](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | [Tensorflow](https://github.com/tensorflow/models/tree/master/slim) | 80.20 | 95.30
 [SE-ResNeXt101_32x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | [Caffe](https://github.com/hujie-frank/SENet) | 80.19 | 95.04
-[InceptionV4](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | Our porting | 80.10 | 94.89
+[Inception-v4](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | Our porting | 80.10 | 94.89
 [ResNeXt101_64x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/ResNeXt*-models) | [Torch7](https://github.com/facebookresearch/ResNeXt) | 79.60 | 94.70
 [DualPathNet131](https://github.com/CeLuigi/models-comparison.pytorch/wiki/DPN*-models) | Our porting | 79.44 | 94.60
 [DualPathNet98](https://github.com/CeLuigi/models-comparison.pytorch/wiki/DPN*-models) | Our porting | 79.23 | 94.49
@@ -32,7 +32,7 @@ Model | Version | Acc@1 | Acc@5
 [FBResNet152](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Other-models#facebook-resnet) | [Torch7](https://github.com/facebook/fb.resnet.torch) | 77.84 | 93.84
 [SE-ResNet50](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | [Caffe](https://github.com/hujie-frank/SENet) | 77.63 | 93.64
 [SE-ResNet50](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | Our porting | 77.61 | 93.80
-[InceptionV3](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v3) | [Pytorch](https://github.com/pytorch/vision#models) | 77.50 | 93.59
+[Inception-v3](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v3) | [Pytorch](https://github.com/pytorch/vision#models) | 77.50 | 93.59
 [FBResNet152](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Other-models#facebook-resnet) | Our porting | 77.44 | 93.54
 [ResNet101](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#resnet) | [Pytorch](https://github.com/pytorch/vision#models) | 77.31 | 93.56
 [DenseNet161](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#densenet) | [Pytorch](https://github.com/pytorch/vision#models) | 77.15 | 93.60
@@ -59,6 +59,6 @@ NASNet-A-Mobile | [Tensorflow](https://github.com/tensorflow/models/tree/master/
 [MobileNet-v1](https://github.com/CeLuigi/models-comparison.pytorch/wiki/MobileNet*-models#mobilenet-v1) | Our porting | 69.52 | 88.98
 [VGG11](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#vgg) | [Pytorch](https://github.com/pytorch/vision#models) | 68.87 | 88.66
 [GoogLeNet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/GoogLeNet-model) | Our porting | 66.45 | 87.52
-[SqueezeNet1_1](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#squeezenet) | [Pytorch](https://github.com/pytorch/vision#models) | 58.18 | 80.51
-[SqueezeNet1_0](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#squeezenet) | [Pytorch](https://github.com/pytorch/vision#models) | 58.00 | 80.49
+[SqueezeNet-v1.1](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#squeezenet) | [Pytorch](https://github.com/pytorch/vision#models) | 58.18 | 80.51
+[SqueezeNet-v1.0](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#squeezenet) | [Pytorch](https://github.com/pytorch/vision#models) | 58.00 | 80.49
 [Alexnet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#alexnet) | [Pytorch](https://github.com/pytorch/vision#models) | 56.62 | 79.06
