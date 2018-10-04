@@ -44,8 +44,8 @@ Model | Version | Acc@1 | Acc@5
 [DenseNet169](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#densenet) | [Pytorch](https://github.com/pytorch/vision#models) | 75.63 | 92.81
 [DenseNet121](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#densenet) | [Pytorch](https://github.com/pytorch/vision#models) | 74.47 | 91.97
 [VGG19_BN](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#vgg) | [Pytorch](https://github.com/pytorch/vision#models) | 74.22 | 91.85
-NASNet-A-Mobile | [Tensorflow](https://github.com/tensorflow/models/tree/master/research/slim) | 74.00 | 91.60
 [NASNet-A-Mobile](https://github.com/CeLuigi/models-comparison.pytorch/wiki/NASNet*-models) | Our porting | 74.10 | 91.78
+[NASNet-A-Mobile](https://github.com/CeLuigi/models-comparison.pytorch/wiki/NASNet*-models) | [Tensorflow](https://github.com/tensorflow/models/tree/master/research/slim) | 74.00 | 91.60
 [BNInception](https://github.com/CeLuigi/models-comparison.pytorch/wiki/BNInception-model) | Our porting | 73.48 | 91.55
 [VGG16_BN](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#vgg) | [Pytorch](https://github.com/pytorch/vision#models) | 73.48 | 91.54
 [ResNet34](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#resnet) | [Pytorch](https://github.com/pytorch/vision#models) | 73.27 | 91.43
