@@ -54,11 +54,11 @@ NASNet-A-Mobile | [Tensorflow](https://github.com/tensorflow/models/tree/master/
 [VGG16_BN](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 73.518 | 91.608
 [VGG19](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 72.080 | 90.822
 [VGG16](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 71.636 | 90.354
-[VGG13_BN](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 71.508 | 90.494
-[VGG11_BN](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 70.452 | 89.818
-[ResNet18](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 70.142 | 89.274
-[VGG13](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 69.662 | 89.264
-[MobileNet-v1](https://github.com/CeLuigi/models-comparison.pytorch/wiki/MobileNet*-models) | [Pytorch](https://github.com/pytorch/vision#models) | 68.87 | 88.66
+[VGG13_BN](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#vgg) | [Pytorch](https://github.com/pytorch/vision#models) | 71.62 | 90.36
+[VGG11_BN](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#vgg) | [Pytorch](https://github.com/pytorch/vision#models) | 70.41 | 89.72
+[VGG13](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#vgg) | [Pytorch](https://github.com/pytorch/vision#models) | 69.98 | 89.31
+[ResNet18](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#resnet) | [Pytorch](https://github.com/pytorch/vision#models) | 69.64 | 88.98
+[MobileNet-v1](https://github.com/CeLuigi/models-comparison.pytorch/wiki/MobileNet*-models#mobilenet-v1) | Our porting | 69.52 | 88.98
 [VGG11](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#vgg) | [Pytorch](https://github.com/pytorch/vision#models) | 68.87 | 88.66
 [GoogLeNet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/GoogLeNet-model) | Our porting | 66.45 | 87.52
 [SqueezeNet1_1](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#squeezenet) | [Pytorch](https://github.com/pytorch/vision#models) | 58.18 | 80.51
