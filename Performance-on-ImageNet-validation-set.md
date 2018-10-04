@@ -62,6 +62,6 @@ NASNet-A-Mobile | [Tensorflow](https://github.com/tensorflow/models/tree/master/
 [MobileNet-v1](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 68.87 | 88.66
 [VGG11](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 68.87 | 88.66
 [GoogLeNet](https://github.com/CeLuigi/models-comparison.pytorch/blob/master/pretrainedmodels/models/googlenet.py) | Our porting | 66.45 | 87.52
-[SqueezeNet1_1](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 58.18 | 80.51
-[SqueezeNet1_0](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 58.00 | 80.49
-[Alexnet](https://github.com/CeLuigi/models-comparison.pytorch#torchvision) | [Pytorch](https://github.com/pytorch/vision#models) | 56.62 | 79.06
+[SqueezeNet1_1](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#squeezenet) | [Pytorch](https://github.com/pytorch/vision#models) | 58.18 | 80.51
+[SqueezeNet1_0](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#squeezenet) | [Pytorch](https://github.com/pytorch/vision#models) | 58.00 | 80.49
+[Alexnet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/TorchVision-models#alexnet) | [Pytorch](https://github.com/pytorch/vision#models) | 56.62 | 79.06
