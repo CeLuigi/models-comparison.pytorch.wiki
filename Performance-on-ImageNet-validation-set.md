@@ -4,28 +4,26 @@ Results were obtained using (center cropped) images of the same size.
 
 Model | Version | Acc@1 | Acc@5
 --- | --- | --- | ---
-NASNet-A-Large | [Tensorflow](https://github.com/tensorflow/models/tree/master/research/slim) | 82.69 | 96.16
-[NASNet-A-Large](https://github.com/CeLuigi/models-comparison.pytorch#nasnet) | Our porting | 82.50 | 95.45
-SENet154 | [Caffe](https://github.com/hujie-frank/SENet) | 81.32 | 95.53
-[SENet154](https://github.com/CeLuigi/models-comparison.pytorch#senet) | Our porting | 81.32 | 95.45
-InceptionResNetV2 | [Tensorflow](https://github.com/tensorflow/models/tree/master/slim) | 80.40 | 95.30
-InceptionV4 | [Tensorflow](https://github.com/tensorflow/models/tree/master/slim) | 80.20 | 95.30
-[SE-ResNeXt101_32x4d](https://github.com/CeLuigi/models-comparison.pytorch#senet) | Our porting | 80.236 | 95.028
-SE-ResNeXt101_32x4d | [Caffe](https://github.com/hujie-frank/SENet) | 80.19 | 95.04
-[InceptionResNetV2](https://github.com/CeLuigi/models-comparison.pytorch#inception) | Our porting | 80.170 | 95.234
-[InceptionV4](https://github.com/CeLuigi/models-comparison.pytorch#inception) | Our porting | 80.062 | 94.926
-[DualPathNet107_5k](https://github.com/CeLuigi/models-comparison.pytorch#dualpathnetworks) | Our porting | 79.746 | 94.684
-ResNeXt101_64x4d | [Torch7](https://github.com/facebookresearch/ResNeXt) | 79.6 | 94.7
-[DualPathNet131](https://github.com/CeLuigi/models-comparison.pytorch#dualpathnetworks) | Our porting | 79.432 | 94.574
-[DualPathNet92_5k](https://github.com/CeLuigi/models-comparison.pytorch#dualpathnetworks) | Our porting | 79.400 | 94.620
-[DualPathNet98](https://github.com/CeLuigi/models-comparison.pytorch#dualpathnetworks) | Our porting | 79.224 | 94.488
-[SE-ResNeXt50_32x4d](https://github.com/CeLuigi/models-comparison.pytorch#senet) | Our porting | 79.076 | 94.434
-SE-ResNeXt50_32x4d | [Caffe](https://github.com/hujie-frank/SENet) | 79.03 | 94.46
-[Xception](https://github.com/CeLuigi/models-comparison.pytorch#xception) | [Keras](https://github.com/keras-team/keras/blob/master/keras/applications/xception.py) | 79.000 | 94.500
-[ResNeXt101_64x4d](https://github.com/CeLuigi/models-comparison.pytorch#resnext) | Our porting | 78.956 | 94.252
-[Xception](https://github.com/CeLuigi/models-comparison.pytorch#xception) | Our porting | 78.888 | 94.292
-ResNeXt101_32x4d | [Torch7](https://github.com/facebookresearch/ResNeXt) | 78.8 | 94.4
-SE-ResNet152 | [Caffe](https://github.com/hujie-frank/SENet) | 78.66 | 94.46
+[NASNet-A-Large](https://github.com/CeLuigi/models-comparison.pytorch/wiki/NASNet*-models) | [Tensorflow](https://github.com/tensorflow/models/tree/master/research/slim) | 82.69 | 96.16
+[NASNet-A-Large](https://github.com/CeLuigi/models-comparison.pytorch/wiki/NASNet*-models) | Our porting | 82.50 | 95.45
+[InceptionResNetV2](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | [Tensorflow](https://github.com/tensorflow/models/tree/master/slim) | 80.40 | 95.30
+[SENet154](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | [Caffe](https://github.com/hujie-frank/SENet) | 81.32 | 95.53
+[SENet154](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | Our porting | 81.32 | 95.45
+[InceptionResNetV2](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | Our porting | 80.28 | 95.14
+[SE-ResNeXt101_32x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | Our porting | 80.28 | 95.02
+[InceptionV4](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | [Tensorflow](https://github.com/tensorflow/models/tree/master/slim) | 80.20 | 95.30
+[SE-ResNeXt101_32x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | [Caffe](https://github.com/hujie-frank/SENet) | 80.19 | 95.04
+[InceptionV4](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Inception*-models#inception-v4-and-inception-resnet) | Our porting | 80.10 | 94.89
+[ResNeXt101_64x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/ResNeXt*-models) | [Torch7](https://github.com/facebookresearch/ResNeXt) | 79.60 | 94.70
+[DualPathNet131](https://github.com/CeLuigi/models-comparison.pytorch/wiki/DPN*-models) | Our porting | 79.44 | 94.60
+[DualPathNet98](https://github.com/CeLuigi/models-comparison.pytorch/wiki/DPN*-models) | Our porting | 79.23 | 94.49
+[SE-ResNeXt50_32x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | Our porting | 79.11 | 94.48
+[SE-ResNeXt50_32x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | [Caffe](https://github.com/hujie-frank/SENet) | 79.03 | 94.46
+[Xception](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Xception-model) | [Keras](https://github.com/keras-team/keras/blob/master/keras/applications/xception.py) | 79.00 | 94.50
+[ResNeXt101_64x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/ResNeXt*-models) | Our porting | 78.98 | 94.26
+[ResNeXt101_32x4d](https://github.com/CeLuigi/models-comparison.pytorch/wiki/ResNeXt*-models) | [Torch7](https://github.com/facebookresearch/ResNeXt) | 78.80 | 94.40
+[Xception](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Xception-model) | Our porting | 78.79 | 94.26
+[SE-ResNet152](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | [Caffe](https://github.com/hujie-frank/SENet) | 78.66 | 94.46
 [SE-ResNet152](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | Our porting | 78.64 | 94.39
 [SE-ResNet101](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | Our porting | 78.42 | 94.17
 [SE-ResNet101](https://github.com/CeLuigi/models-comparison.pytorch/wiki/SENet*-models) | [Caffe](https://github.com/hujie-frank/SENet) | 78.25 | 94.28
