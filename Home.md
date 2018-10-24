@@ -8,3 +8,6 @@ We consider multiple performance indices useful for a comprehensive benchmark of
 * Memory usage
 * Computational complexity
 * Inference time
+
+# Interactive plots
+* Accuracy _vs._ computational complexity
