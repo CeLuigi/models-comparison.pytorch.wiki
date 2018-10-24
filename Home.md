@@ -10,4 +10,4 @@ We consider multiple performance indices useful for a comprehensive benchmark of
 * Inference time
 
 # Interactive plots
-* Accuracy _vs._ computational complexity
+* [Accuracy _vs._ computational complexity](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Accuracy-vs-Computational-complexity)
