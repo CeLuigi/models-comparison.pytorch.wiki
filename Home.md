@@ -6,6 +6,5 @@ We consider multiple performance indices useful for a comprehensive benchmark of
 * [Accuracy on ImageNet](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Performance-on-ImageNet-validation-set)
 * Model complexity
 * Memory usage
-* Computational complexity
 * Inference time
-* [Accuracy _vs._ computational complexity](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Accuracy-vs-Computational-complexity)
+* [Accuracy _vs._ Computational complexity](https://github.com/CeLuigi/models-comparison.pytorch/wiki/Accuracy-vs-Computational-complexity)
