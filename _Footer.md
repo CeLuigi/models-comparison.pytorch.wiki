@@ -1,1 +1,1 @@
-[Back to home](https://celuigi.github.io/models-comparison.pytorch/#architectures)
+[Back to GitHub Page](https://celuigi.github.io/models-comparison.pytorch/#architectures)
